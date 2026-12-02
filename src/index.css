@@ -1,0 +1,26 @@
+@import "tailwindcss";
+/* for dark theme */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* for font change */
+@theme {
+  --font-poppins: Poppins, sans-serif;
+  --font-script: Great Vibes, cursive;
+}
+
+/* @layer components {
+  p {
+    font-size: var(--text-base);
+    color: var(--color-gray-700);
+  }
+  h1 {
+    font-size: var(--text-2xl--line-height);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-gray-950);
+  }
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-gray-950);
+  }
+} */
