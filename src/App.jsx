@@ -1,5 +1,10 @@
 import { useEffect, useMemo, useState } from "react";
 import dogImg from "/src/assets/img/dog.jpg";
+import img1 from "./assets/img/image1.jpg";
+import img2 from "./assets/img/image2.jpg";
+import img3 from "./assets/img/image3.jpg";
+import img4 from "./assets/img/image4.jpg";
+import img5 from "./assets/img/image5.jpg";
 
 const initialUsers = [
   { id: 1, name: "Atul Awari", email: "atul@example.com", role: "Admin" },
@@ -858,6 +863,83 @@ function App() {
               />
             </div>
           </section>
+
+          <section className="mb-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            <iframe
+              className="mx-auto aspect-video w-full max-w-xl rounded-lg"
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </section>
+          {/* image columns */}
+          <h1>With Image Columns</h1>
+          <div className="columns-1 gap-4 space-y-4 sm:columns-2 sm:gap-6 sm:space-y-6 md:columns-3 lg:gap-8 lg:space-y-8">
+            <img
+              className="aspect-3/2 w-full break-inside-avoid rounded-lg object-cover"
+              src={img1}
+              alt="Image 1"
+            />
+            <img
+              className="aspect-square w-full break-inside-avoid rounded-lg object-cover"
+              src={img2}
+              alt="Image 2"
+            />
+            <img
+              className="aspect-square w-full break-inside-avoid rounded-lg object-cover"
+              src={img3}
+              alt="Image 3"
+            />
+            <img
+              className="aspect-3/2 w-full break-inside-avoid rounded-lg object-cover"
+              src={img4}
+              alt="Image 4"
+            />
+            <img
+              className="aspect-3/2 w-full break-inside-avoid rounded-lg object-cover"
+              src={img5}
+              alt="Image 5"
+            />
+            <img
+              className="aspect-square w-full break-inside-avoid rounded-lg object-cover"
+              src={img2}
+              alt="Image 6"
+            />
+          </div>
+          {/* with grid */}
+          <h1>With Image Grid</h1>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 md:grid-cols-3 lg:gap-8">
+            <img
+              className="aspect-square w-full rounded-lg object-cover"
+              src={img5}
+              alt="Image 1"
+            />
+            <img
+              className="aspect-square w-full rounded-lg object-cover"
+              src={img4}
+              alt="Image 2"
+            />
+            <img
+              className="aspect-square w-full rounded-lg object-cover"
+              src={img2}
+              alt="Image 3"
+            />
+            <img
+              className="aspect-square w-full rounded-lg object-cover"
+              src={img3}
+              alt="Image 4"
+            />
+            <img
+              className="aspect-square w-full rounded-lg object-cover"
+              src={img1}
+              alt="Image 5"
+            />
+            <img
+              className="aspect-square w-full rounded-lg object-cover"
+              src={img5}
+              alt="Image 6"
+            />
+          </div>
 
           {/* light dark mode */}
           {/* <div className="min-h-screen bg-gray-100 dark:bg-gray-950 p-10 transition-colors duration-300"> */}
