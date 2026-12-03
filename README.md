@@ -1,16 +1,99 @@
-# React + Vite
+# React Admin Dashboard — Tailwind CSS v4
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React Admin Dashboard built with **React**, **Vite**, and **Tailwind CSS v4**, featuring dark/light theme toggling and deployed on GitHub Pages.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [https://github.io](https://github.io)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React (JSX)
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`)
+- **Deployment:** GitHub Pages (`gh-pages`)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📁 Project Structure
+
+```text
+tailwind-css-project/
+├── public/
+├── src/
+│   ├── assets/
+│   │   └── img/
+│   ├── App.css
+│   ├── App.jsx
+│   ├── DarkLight.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+---
+
+## 💻 Local Development Setup
+
+1. **Clone the repository:**
+
+   ```bash
+   git clone https://github.com
+   cd tailwind-css-project
+   ```
+
+2. **Install dependencies:**
+
+   ```bash
+   npm install
+   ```
+
+3. **Start the local development server:**
+   ```bash
+   npm run dev
+   ```
+   Open `http://localhost:5173/tailwind-css-project/` (or `http://localhost:5173/`) in your browser.
+
+---
+
+## 🔄 Git & Deployment Workflow
+
+### 1. Push Code Changes to GitHub (`main` branch)
+
+```bash
+git add .
+git commit -m "Describe your changes"
+git push
+```
+
+### 2. Deploy Live Site to GitHub Pages (`gh-pages` branch)
+
+```bash
+npm run deploy
+```
+
+_(Note: `npm run deploy` automatically runs `npm run build` via the `predeploy` script and publishes the `dist/` folder to GitHub Pages.)_
+
+---
+
+## ⚙️ Key Configuration
+
+- **`package.json`:**
+  ```json
+  "homepage": "https://github.io",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  }
+  ```
+- **`vite.config.js`:** Uses `base: '/tailwind-css-project/'` (or `command === 'build' ? '/tailwind-css-project/' : '/'`) so assets resolve properly on GitHub Pages.
+
+---
+
+## 👤 Author
+
+**Atul Awari** — [GitHub Profile](https://github.com)
