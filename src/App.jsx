@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import dogImg from "/src/assets/img/dog.jpg";
 
 const initialUsers = [
   { id: 1, name: "Atul Awari", email: "atul@example.com", role: "Admin" },
@@ -809,7 +810,7 @@ function App() {
             />
           </div> */}
           {/* Responsive Image */}
-          <div className="mx-auto max-w-md overflow-hidden rounded-xl bg-white shadow-md md:max-w-2xl">
+          <div className="mx-auto mb-8 max-w-md overflow-hidden rounded-xl bg-white shadow-md md:max-w-2xl">
             <div className="md:flex">
               <div className="md:shrink-0">
                 <img
@@ -836,6 +837,28 @@ function App() {
               </div>
             </div>
           </div>
+          {/* image aspect ratio */}
+          <section className="mb-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            <div>
+              {/* <img
+              className="mx-auto aspect-3/2 h-auto w-full max-w-sm rounded-lg object-cover"
+              src={dogImg}
+              alt="Dog"
+            /> */}
+
+              <img
+                className=" mx-auto aspect-3/2 h-auto w-full max-w-sm rounded-lg object-cover"
+                src="/src/assets/img/dog.jpg"
+                alt="Dog"
+              />
+              <img
+                className=" mx-auto aspect-square w-full max-w-sm rounded-lg object-cover"
+                src="/src/assets/img/dog.jpg"
+                alt="Dog"
+              />
+            </div>
+          </section>
+
           {/* light dark mode */}
           {/* <div className="min-h-screen bg-gray-100 dark:bg-gray-950 p-10 transition-colors duration-300"> */}
           {/* Theme Toggle */}
