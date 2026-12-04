@@ -940,6 +940,142 @@ function App() {
               alt="Image 6"
             />
           </div>
+          {/* break after column */}
+          <section className="mb-8 mt-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            <div class="columns-2">
+              <p>Well, let me tell you something, ...</p>
+              <p class="break-after-column md:break-after-auto">
+                Sure, go ahead, laugh...
+              </p>
+              <p>Maybe we can live without...</p>
+              <p>Look. If you think this is...</p>
+            </div>
+          </section>
+
+          {/* break-inside-column */}
+          <section className="mb-8 mt-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            <div class="columns-2">
+              <p>Let me tell you something, ...</p>
+              <p class="break-inside-avoid-column md:break-inside-auto">
+                Sure, go ahead, laugh...
+              </p>
+              <p>Maybe we can live without...</p>
+              <p>Look. If you think this is...</p>
+            </div>
+          </section>
+          <section className="mb-8 mt-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            <p className="flex justify-center mb-0">Z-index</p>
+            <div className="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8">
+              <div className="flex justify-center -space-x-3 font-mono text-sm leading-6 font-bold text-white">
+                <div class="z-40 md:z-40 flex size-16 items-center justify-center rounded-full bg-pink-500 shadow-lg outline-2 outline-white dark:outline-[#11121E]">
+                  05
+                </div>
+                <div class="z-30 md:z-30 flex size-16 items-center justify-center rounded-full bg-pink-500 shadow-lg outline-2 outline-white dark:outline-[#11121E]">
+                  04
+                </div>
+                <div class="z-20 md:z-20 flex size-16 items-center justify-center rounded-full bg-pink-500 shadow-lg outline-2 outline-white dark:outline-[#11121E]">
+                  03
+                </div>
+                <div class="z-10 md:z-10 flex size-16 items-center justify-center rounded-full bg-pink-500 shadow-lg outline-2 outline-white dark:outline-[#11121E]">
+                  02
+                </div>
+                <div class="z-0 md:z-0 flex size-16 items-center justify-center rounded-full bg-pink-500 shadow-lg outline-2 outline-white dark:outline-[#11121E]">
+                  01
+                </div>
+              </div>
+            </div>
+          </section>
+          <div class="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8">
+            <div class="grid grid-cols-6 gap-4 text-center font-mono text-sm leading-6 font-bold text-white">
+              <div class="rounded-lg p-4 border text-black/10 dark:text-white/12.5 bg-size-[8px_8px] bg-top-left bg-[repeating-linear-gradient(315deg,currentColor_0,currentColor_1px,transparent_0,transparent_50%)]"></div>
+              <div class="col-span-4 col-start-2 rounded-lg bg-sky-500 p-4">
+                01
+              </div>
+              <div class="rounded-lg p-4 border text-black/10 dark:text-white/12.5 bg-size-[8px_8px] bg-top-left bg-[repeating-linear-gradient(315deg,currentColor_0,currentColor_1px,transparent_0,transparent_50%)]"></div>
+              <div class="col-start-1 col-end-3 rounded-lg bg-sky-500 p-4">
+                02
+              </div>
+              <div class="rounded-lg p-4 border text-black/10 dark:text-white/12.5 bg-size-[8px_8px] bg-top-left bg-[repeating-linear-gradient(315deg,currentColor_0,currentColor_1px,transparent_0,transparent_50%)]"></div>
+              <div class="rounded-lg p-4 border text-black/10 dark:text-white/12.5 bg-size-[8px_8px] bg-top-left bg-[repeating-linear-gradient(315deg,currentColor_0,currentColor_1px,transparent_0,transparent_50%)]"></div>
+              <div class="col-span-2 col-end-7 rounded-lg bg-sky-500 p-4">
+                03
+              </div>
+              <div class="col-start-1 col-end-7 rounded-lg bg-sky-500 p-4">
+                04
+              </div>
+            </div>
+          </div>
+          <section className="mb-8 mt-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            <div class="flex md-flex-row gap-x-4 font-mono text-sm leading-6 font-bold text-white">
+              <div class="flex h-14 w-14 items-center justify-center rounded-lg bg-fuchsia-500">
+                01
+              </div>
+              <div class="flex h-14 w-14 items-center justify-center rounded-lg bg-fuchsia-500">
+                02
+              </div>
+              <div class="flex h-14 w-14 items-center justify-center rounded-lg bg-fuchsia-500">
+                03
+              </div>
+            </div>
+          </section>
+          <section className="mb-8 mt-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            <div class="flex flex-row-reverse gap-x-4 font-mono text-sm leading-6 font-bold text-white">
+              <div class="flex h-14 w-14 items-center justify-center rounded-lg bg-fuchsia-500">
+                01
+              </div>
+              <div class="flex h-14 w-14 items-center justify-center rounded-lg bg-fuchsia-500">
+                02
+              </div>
+              <div class="flex h-14 w-14 items-center justify-center rounded-lg bg-fuchsia-500">
+                03
+              </div>
+            </div>
+          </section>
+          <section className="mb-8 mt-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            <div class="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8">
+              <div class="grid grid-cols-1">
+                <div class="col-start-1 row-start-1 rounded-lg border text-black/10 dark:text-white/12.5 bg-size-[8px_8px] bg-top-left bg-[repeating-linear-gradient(315deg,currentColor_0,currentColor_1px,transparent_0,transparent_50%)]"></div>
+                <div class="col-start-1 row-start-1 flex flex-nowrap gap-4 rounded-lg font-mono text-sm/6 font-bold text-white">
+                  <div class="w-2/5 flex-none last:pr-8">
+                    <div class="flex w-full items-center justify-center rounded-lg bg-sky-500 p-4">
+                      01
+                    </div>
+                  </div>
+                  <div class="w-2/5 flex-none last:pr-8">
+                    <div class="flex w-full items-center justify-center rounded-lg bg-sky-500 p-4">
+                      02
+                    </div>
+                  </div>
+                  <div class="w-2/5 flex-none last:pr-8">
+                    <div class="flex w-full items-center justify-center rounded-lg bg-sky-500 p-4">
+                      03
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="grid grid-cols-[auto_1fr_auto] gap-x-4 px-4 py-6">
+            <div>
+              <img
+                className="size-28 rounded-full"
+                src="src/assets/img/men.jpg"
+              />
+              <div class="font-semibold text-gray-900 sm:col-start-2 dark:text-white">
+                Spencer Sharp
+              </div>
+              <p class="self-baseline-last text-sm sm:col-start-2">
+                Working on the future of astronaut recruitment at Space Recruit.
+              </p>
+            </div>
+            <a
+              href="#"
+              class="self-baseline-last font-mono text-xs font-medium text-gray-400 underline hover:text-blue-500 dark:text-gray-500"
+            >
+              spacerecruit.com
+            </a>
+          </div>
 
           {/* light dark mode */}
           {/* <div className="min-h-screen bg-gray-100 dark:bg-gray-950 p-10 transition-colors duration-300"> */}
