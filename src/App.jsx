@@ -856,11 +856,11 @@ function App() {
                 src="/src/assets/img/dog.jpg"
                 alt="Dog"
               />
-              <img
+              {/* <img
                 className=" mx-auto aspect-square w-full max-w-sm rounded-lg object-cover"
                 src="/src/assets/img/dog.jpg"
                 alt="Dog"
-              />
+              /> */}
             </div>
           </section>
 
@@ -1055,26 +1055,252 @@ function App() {
               </div>
             </div>
           </section>
-
-          <div class="grid grid-cols-[auto_1fr_auto] gap-x-4 px-4 py-6">
-            <div>
-              <img
-                className="size-28 rounded-full"
-                src="src/assets/img/men.jpg"
-              />
-              <div class="font-semibold text-gray-900 sm:col-start-2 dark:text-white">
-                Spencer Sharp
+          <section className="mb-8 mt-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            <div class="grid grid-cols-[auto_1fr_auto] gap-x-4 px-4 py-6">
+              <div>
+                <img
+                  className="size-28 rounded-full"
+                  src="src/assets/img/men.jpg"
+                />
+                <div class="font-semibold text-gray-900 sm:col-start-2 dark:text-white">
+                  Spencer Sharp
+                </div>
+                <p class="self-baseline-last text-sm sm:col-start-2">
+                  Working on the future of astronaut recruitment at Space
+                  Recruit.
+                </p>
               </div>
-              <p class="self-baseline-last text-sm sm:col-start-2">
-                Working on the future of astronaut recruitment at Space Recruit.
-              </p>
+              <a
+                href="#"
+                class="self-baseline-last font-mono text-xs font-medium text-gray-400 underline hover:text-blue-500 dark:text-gray-500"
+              >
+                spacerecruit.com
+              </a>
             </div>
-            <a
-              href="#"
-              class="self-baseline-last font-mono text-xs font-medium text-gray-400 underline hover:text-blue-500 dark:text-gray-500"
-            >
-              spacerecruit.com
-            </a>
+          </section>
+          <section className="mb-8 mt-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            {/* superscript */}
+            <div className="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8">
+              <p class="text-center font-source text-lg text-gray-900 ordinal dark:text-gray-200">
+                1st
+              </p>
+              <p class="text-center font-ubuntu-mono text-lg text-gray-900 stacked-fractions dark:text-gray-200">
+                1/2 3/4 5/6
+              </p>
+              <div class="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8">
+                <dl class="mx-auto grid max-w-2xs grid-cols-2 text-gray-900 dark:text-gray-200">
+                  <dt class="border-b border-gray-200 py-2 dark:border-white/10">
+                    Subtotal
+                  </dt>
+                  <dd class="border-b border-gray-200 py-2 text-right slashed-zero tabular-nums dark:border-white/10">
+                    $100.00
+                  </dd>
+                  <dt class="border-b border-gray-200 py-2 dark:border-white/10">
+                    Tax
+                  </dt>
+                  <dd class="border-b border-gray-200 py-2 text-right slashed-zero tabular-nums dark:border-white/10">
+                    $14.50
+                  </dd>
+                  <dt class="py-2 font-medium">Total</dt>
+                  <dd class="py-2 text-right font-medium slashed-zero tabular-nums">
+                    $114.50
+                  </dd>
+                </dl>
+              </div>
+            </div>
+          </section>
+          <section className="mb-8 mt-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            <article>
+              <time>Mar 10, 2020</time>
+              <h2>Boost your conversion rate</h2>
+              <p class="line-clamp-3">
+                Nulla dolor velit adipisicing duis excepteur esse in duis
+                nostrud occaecat mollit incididunt deserunt sunt. Ut ut sunt
+                laborum ex occaecat eu tempor labore enim adipisicing minim ad.
+                Est in quis eu dolore occaecat excepteur fugiat dolore nisi
+                aliqua fugiat enim ut cillum. Labore enim duis nostrud eu. Est
+                ut eiusmod consequat irure quis deserunt ex. Enim laboris dolor
+                magna pariatur. Dolor et ad sint voluptate sunt elit mollit
+                officia ad enim sit consectetur enim.
+              </p>
+              <div className="mt-4 flex gap-x-2.5 text-sm leading-6 font-semibold text-gray-900 dark:text-gray-200">
+                <img
+                  className="h-6 w-6 flex-none rounded-full bg-gray-50 dark:bg-gray-900"
+                  src="src/assets/img/men.jpg"
+                />
+                Lindsay Walton
+              </div>
+            </article>
+          </section>
+          <section className="mb-8 mt-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            <div className="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8">
+              <div className="flex flex-col gap-8">
+                <ul class="list-disc md:list-disc">
+                  <li>
+                    Now this is a story all about how, my life got
+                    flipped-turned upside down
+                  </li>
+                  <li>
+                    Now this is a story all about how, my life got
+                    flipped-turned upside down
+                  </li>
+                  <li>
+                    Now this is a story all about how, my life got
+                    flipped-turned upside down
+                  </li>
+                </ul>
+
+                <ol class="list-decimal md:list-decimal">
+                  <li>
+                    Now this is a story all about how, my life got
+                    flipped-turned upside down
+                  </li>
+                  <li>
+                    Now this is a story all about how, my life got
+                    flipped-turned upside down
+                  </li>
+                  <li>
+                    Now this is a story all about how, my life got
+                    flipped-turned upside down
+                  </li>
+                </ol>
+
+                <ul class="list-none md:list-none">
+                  <li>
+                    Now this is a story all about how, my life got
+                    flipped-turned upside down
+                  </li>
+                  <li>
+                    Now this is a story all about how, my life got
+                    flipped-turned upside down
+                  </li>
+                  <li>
+                    Now this is a story all about how, my life got
+                    flipped-turned upside down
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <p class="overline">
+              Now this is a story all about how, my life got flipped-turned
+              upside down
+            </p>
+            <p class="capitalize md:uppercase">Lorem ipsum dolor sit amet</p>
+            <p class="indent-8">
+              So I started to walk into the water.Now this is a story all about
+              how, my life got flipped-turned upside down
+            </p>
+            <p class="whitespace-normal">
+              Hey everyone! It's almost 2022 and we still don't know if there
+              are aliens living among us, or do we? Maybe the person writing
+              this is an alien. You will never know.
+            </p>
+          </section>
+          <section className="mb-8 mt-8 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-900">
+            <div className="bg-[url(/src/assets/img/image4.jpg)] h-64 overflow-y-scroll bg-center md:bg-top ">
+              <div className="min-h-full bg-black/40 p-8 sm:px-16 sm:py-12">
+                <p className="text-center font-serif text-xl leading-6 text-white italic sm:text-2xl sm:leading-8">
+                  Because the mail never stops. It just keeps coming and coming
+                  and coming, there's never a let-up. It's relentless. Every day
+                  it piles up more and more and more. And you gotta get it out
+                  but the more you get it out the more it keeps coming in. And
+                  then the barcode reader breaks and it's Publisher's Clearing
+                  House day.
+                </p>
+                <div class="font-inter mt-6 text-center text-sm font-bold text-white sm:text-base">
+                  — Newman
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8">
+            <div class="flex flex-col items-center justify-around gap-4 text-center text-sm leading-6 font-bold text-white sm:flex-row">
+              <div class="flex shrink-0 flex-col items-center">
+                <p class="mb-3 text-center font-mono text-xs font-medium text-gray-500 dark:text-gray-400">
+                  rounded-t-lg
+                </p>
+                <div class="size-16 rounded-t-lg bg-blue-500 p-4"></div>
+              </div>
+              <div class="flex shrink-0 flex-col items-center">
+                <p class="mb-3 text-center font-mono text-xs font-medium text-gray-500 dark:text-gray-400">
+                  rounded-r-lg
+                </p>
+                <div class="size-16 rounded-r-lg bg-blue-500 p-4"></div>
+              </div>
+              <div class="flex shrink-0 flex-col items-center">
+                <p class="mb-3 text-center font-mono text-xs font-medium text-gray-500 dark:text-gray-400">
+                  rounded-b-lg
+                </p>
+                <div class="size-16 rounded-b-lg bg-blue-500 p-4"></div>
+              </div>
+              <div class="flex shrink-0 flex-col items-center">
+                <p class="mb-3 text-center font-mono text-xs font-medium text-gray-500 dark:text-gray-400">
+                  rounded-l-lg
+                </p>
+                <div class="size-16 rounded-l-lg bg-blue-500 p-4"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8">
+            <div class="flex flex-col items-center justify-around gap-4 text-center text-sm leading-6 font-bold text-white sm:flex-row">
+              <div class="flex shrink-0 flex-col items-center">
+                <p class="mb-3 text-center font-mono text-xs font-medium text-gray-500 dark:text-gray-400">
+                  border-t-4
+                </p>
+                <div class="size-16 border-t-4 border-indigo-500 p-4 outline-1 -outline-offset-1 outline-gray-900/20 outline-dashed dark:outline-white/20"></div>
+              </div>
+              <div class="flex shrink-0 flex-col items-center">
+                <p class="mb-3 text-center font-mono text-xs font-medium text-gray-500 dark:text-gray-400">
+                  border-r-4
+                </p>
+                <div class="size-16 border-r-4 border-indigo-500 p-4 outline-1 -outline-offset-1 outline-gray-900/20 outline-dashed dark:outline-white/20"></div>
+              </div>
+              <div class="flex shrink-0 flex-col items-center">
+                <p class="mb-3 text-center font-mono text-xs font-medium text-gray-500 dark:text-gray-400">
+                  border-b-4
+                </p>
+                <div class="size-16 border-b-4 border-indigo-500 p-4 outline-1 -outline-offset-1 outline-gray-900/20 outline-dashed dark:outline-white/20"></div>
+              </div>
+              <div class="flex shrink-0 flex-col items-center">
+                <p class="mb-3 text-center font-mono text-xs font-medium text-gray-500 dark:text-gray-400">
+                  border-l-4
+                </p>
+                <div class="size-16 border-l-4 border-indigo-500 p-4 outline-1 -outline-offset-1 outline-gray-900/20 outline-dashed dark:outline-white/20"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8">
+            <div class="flex flex-col items-center justify-around gap-4 text-center text-sm leading-6 font-bold text-white sm:flex-row">
+              <div class="flex shrink-0 flex-col items-center">
+                <p class="mb-3 text-center font-mono text-xs font-medium text-gray-500 dark:text-gray-400">
+                  border-x-4
+                </p>
+                <div class="size-16 border-x-4 border-indigo-500 p-4 outline-1 -outline-offset-1 outline-gray-900/20 outline-dashed dark:outline-white/20"></div>
+              </div>
+              <div class="flex shrink-0 flex-col items-center">
+                <p class="mb-3 text-center font-mono text-xs font-medium text-gray-500 dark:text-gray-400">
+                  border-y-4
+                </p>
+                <div class="size-16 border-y-4 border-indigo-500 p-4 outline-1 -outline-offset-1 outline-gray-900/20 outline-dashed dark:outline-white/20"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8">
+            <div class="mx-auto grid max-w-lg grid-cols-3 divide-x-4 divide-indigo-500 rounded-lg text-center font-mono text-sm leading-6 font-bold text-gray-400">
+              <div class="p-4 outline-1 -outline-offset-1 outline-gray-900/20 outline-dashed dark:outline-white/20">
+                01
+              </div>
+              <div class="p-4 outline-1 -outline-offset-1 outline-gray-900/20 outline-dashed dark:outline-white/20">
+                02
+              </div>
+              <div class="p-4 outline-1 -outline-offset-1 outline-gray-900/20 outline-dashed dark:outline-white/20">
+                03
+              </div>
+            </div>
           </div>
 
           {/* light dark mode */}
